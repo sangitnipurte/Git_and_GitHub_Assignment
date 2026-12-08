@@ -1,8 +1,6 @@
-
 {
     "project": "Git and GitHub Assignment",
-    "student": "Sangit Vilas Nipurte",
-    "course": "Computer Engineering",
-    "subject": "DevOps",
-    "message": "Flask API is running successfully"
+    "message": "Updated from main branch",
+    "status": "Main Branch Update",
+    "version": 1
 }
