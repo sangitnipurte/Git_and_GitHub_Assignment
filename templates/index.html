@@ -1,11 +1,56 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>GitHub DevOps Project</title>
+    <title>My To-Do List</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
-    <h1>Git and GitHub Assignment</h1>
-    <p>Flask application running successfully!</p>
-    <a href="/api">View API Data</a>
+
+<div class="container">
+    <h2>To-Do List</h2>
+
+    <form>
+        <label>Item Name</label>
+        <input type="text" name="itemName"
+               placeholder="Enter item name" required>
+
+        <label>Item Description</label>
+        <textarea name="itemDescription"
+                  placeholder="Enter item description"
+                  required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
 </body>
 </html>
